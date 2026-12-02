@@ -12,4 +12,8 @@ Gerador de cores aleatórias para descobrir cores CSS, feito com **HTML, CSS e J
 ## Como rodar
 Abra o `index.html` no navegador.
 
+## Limitações conhecidas
+- Sem testes automatizados.
+- O histórico se perde ao recarregar a página.
+
 Projeto do módulo 17 do curso Full Stack Turbo (TipsCode), com o modo RGB, a cópia e o histórico adicionados.
